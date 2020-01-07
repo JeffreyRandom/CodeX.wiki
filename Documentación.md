@@ -10,7 +10,7 @@ Este comando se usa para configurar los parámetros y la forma en que quieres qu
 > Uso: /config <[set](#sets)>
 
 ## Sets
-Existen 4 posibles sets [`automod`](#auto-mod), [`adminrole`](#adminrole), [`modrole`](#modrole) y [`logging`](#logging).
+Existen 4 posibles sets [`automod`](#auto-mod), [`adminrole`](#admin-role), [`modrole`](#mod-role) y [`logging`](#logging).
 
 Pero...
 
@@ -23,9 +23,9 @@ Es una configuración alternable, *0 o 1*, *sí o no*.
 
 Dependiendo de la configuración establecida. El bot tomará medidas cuando un usuario llegue a una cantidad X de warns.
 
-> Estas medidas se pueden configurar en /config automod <**Número de warns**> <[Acción](#acciones)>
----
 > Uso:  /config automod <Sí || No || S || N>
+---
+> Estas medidas se pueden configurar en /config automod <**Número de warns**> <[Acción](#acciones)>
 
 ### Acciones
 Hay 3 posibles acciones con respecto al Auto-Mod: [`mute`](#mute), [`kick`](#kick) y [`ban`](#ban)
@@ -55,3 +55,28 @@ Se banea al usuario, al igual que el [muteo](#mute), puede ser temporal.
 
 ---
 > Uso: /config automod <#> ban (tiempo del ban)
+
+### Admin Role
+Este es el rol de Administrador que está en tu servidor. Se usará para determinar que usuarios pueden usar ciertos comandos.
+
+*(Para `/config` simplemente se necesita tener el permiso de ADMINISTRADOR; en cualquier rol.)*
+
+### Mod Role
+Este es el rol de Moderación que está en tu servidor. Este rol lo deberán tener los moderadores de tu servidor para que puedan usar ciertos comandos.
+
+### Logging
+Es una configuración alternable como Auto-Mod. *0 o 1*, *sí o no*.
+
+Dependiendo de la configuración, el bot enviará logs a un canal determinado 
+
+> Uso: /config logs <Sí || No || S || N>
+
+---
+
+El canal de los logs puede ser cambiado usando:
+
+> /config logs <#canal || ID del canal>
+
+Los tipos de logs **se podrán** seleccionar usando:
+
+> /config logs type <[tipo](coming-soon)>
