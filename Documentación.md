@@ -74,11 +74,12 @@ Dependiendo de la configuración, el bot enviará logs a un canal determinado
 > Uso: /config logs <Sí || No || S || N>
 
 ---
-
+### Canal de logs
 El canal de los logs puede ser cambiado usando:
 
 > /config logs <#canal || ID del canal>
 
+### Tipos de logs
 Los tipos de logs **se podrán** seleccionar usando:
 
 > /config logs type <[tipo](coming-soon)>
