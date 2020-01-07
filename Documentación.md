@@ -28,7 +28,7 @@ Dependiendo de la configuración establecida. El bot tomará medidas cuando un u
 > Uso:  /config automod <Sí || No || S || N>
 
 ### Acciones
-Hay 3 posibles acciones con respecto al Auto-Mod: `[mute](#mute)`, `[kick](#kick)` y `[ban](#ban)`
+Hay 3 posibles acciones con respecto al Auto-Mod: [`mute`](#mute), [`kick`](#kick) y [`ban`](#ban)
 
 ### Mute
 Se le da un rol especial sin ningún permiso a un usuario con el fin de que no pueda hablar en ningún canal.
