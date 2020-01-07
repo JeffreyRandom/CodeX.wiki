@@ -59,10 +59,12 @@ Se banea al usuario, al igual que el [muteo](#mute), puede ser temporal.
 ### Admin Role
 Este es el rol de Administrador que está en tu servidor. Se usará para determinar que usuarios pueden usar ciertos comandos.
 
-*(Para `/config` simplemente se necesita tener el permiso de ADMINISTRADOR; en cualquier rol.)*
+> Uso: /config adminrole <@role || ID del Rol>
 
 ### Mod Role
 Este es el rol de Moderación que está en tu servidor. Este rol lo deberán tener los moderadores de tu servidor para que puedan usar ciertos comandos.
+
+> Uso: /config modrole <@role || ID del Rol>
 
 ### Logging
 Es una configuración alternable como Auto-Mod. *0 o 1*, *sí o no*.
