@@ -10,7 +10,7 @@ Este comando se usa para configurar los parámetros y la forma en que quieres qu
 > Uso: /config <[set](#sets)>
 
 ## Sets
-Existen 4 posibles sets [`automod`](#auto-mod), `adminrole`, `modrole` y `logging`.
+Existen 4 posibles sets [`automod`](#auto-mod), [`adminrole`](#adminrole), [`modrole`](#modrole) y [`logging`](#logging).
 
 Pero...
 
@@ -31,10 +31,23 @@ Dependiendo de la configuración establecida. El bot tomará medidas cuando un u
 Hay 3 posibles acciones con respecto al Auto-Mod: [`mute`](#mute), [`kick`](#kick) y [`ban`](#ban)
 
 ### Mute
-Se le da un rol especial sin ningún permiso a un usuario con el fin de que no pueda hablar en ningún canal.
-
-*Es posible hacer que el mute sea temporal poniendo el tiempo deseado del mute. Ejemplo: 1h, 5d, 2m, 2s, etc.*
+Se le da un rol especial sin ningún permiso a un usuario con el fin de que no pueda hablar en ningún canal. Es posible hacer que el mute sea temporal poniendo el tiempo deseado del mute. Ejemplo: 1h, 5d, 2m, 2s, etc.
 > 1 hora, 5 días, 2 minutos, 2 segundos.
 
 ---
 > Uso: /config automod <#> mute (tiempo del mute)
+
+### Kick
+(No recomendado)
+
+Se expulsa al usuario del servidor. Este puede volver a entrar a menos que sea [baneado](#ban).
+
+---
+> Uso: /config automod <#> kick
+
+### Ban
+Se banea al usuario, al igual que el [muteo](#mute), puede ser temporal. Ejemplo: 1h, 5d, 2m, 2s, etc.
+> 1 hora, 5 días, 2 minutos, 2 segundos.
+
+---
+> Uso: /config automod <#> ban (tiempo del ban)
