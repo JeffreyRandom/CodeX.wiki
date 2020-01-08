@@ -28,7 +28,7 @@ Este será el prefijo con el que se ejecutarán los comandos.
 
 *El prefijo predeterminado es `/`*
 
-> Uso: /config prefix <**Nuevo prefijo**>
+> Uso: /config prefix <Nuevo prefijo>
 
 ### Auto-Mod
 Es una configuración alternable, *0 o 1*, *sí o no*.
