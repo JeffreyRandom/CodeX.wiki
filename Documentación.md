@@ -10,6 +10,8 @@
     * [Admin Role](#admin-role)
     * [Mod Role](#mod-role)
     * [Mute Role](#mute-role)
+    * [Logging](#logging)
+      * [Canal de logs](#canal-de-logs)
 
 > El uso de cada comando estará al final de la explicación del mismo y se usarán los `<>` para referirse a lo obligatorio, `()` a lo opcional y `||` para referirse a "o". Estos símbolos no se deberán usar a la hora de ejecutar el comando.
 # Ayuda
