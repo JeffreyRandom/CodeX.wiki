@@ -9,4 +9,4 @@ CodeX, es la versión pública de **Jeffrey Bot** del servidor de [Jeffrey](http
 **99% personalizable.**
 
 # ¿Cuáles son los comandos?
-Todos los comandos se encuentran en la [[documentación]] del bot y en el comando [`/ayuda`](/Documentación#ayuda).
+Todos los comandos se encuentran en la [[documentación]] del bot y en el comando [`/ayuda`](/JeffreyRandom/CodeX/wiki/Documentaciónn#ayuda)
