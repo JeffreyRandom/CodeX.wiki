@@ -3,6 +3,9 @@
 * [MuteSync](#mute-sync)
 * [Config](#config)
   * [Sets](#sets)
+    * [Mute](#mute)
+    * [Kick](#kick)
+    * [Ban](#ban)
 
 > El uso de cada comando estará al final de la explicación del mismo y se usarán los `<>` para referirse a lo obligatorio, `()` a lo opcional y `||` para referirse a "o". Estos símbolos no se deberán usar a la hora de ejecutar el comando.
 # Ayuda
