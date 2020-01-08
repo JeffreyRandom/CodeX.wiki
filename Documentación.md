@@ -37,7 +37,7 @@ Dependiendo de la configuración establecida. El bot tomará medidas cuando un u
 
 > Uso:  /config automod <Sí || No || S || N>
 ---
-> Estas medidas se pueden configurar en /config automod <**Número de warns**> <[Acción](#acciones)>
+> Estas acciones se pueden configurar en /config automod <**Número de warns**> <[Acción](#acciones)>
 
 ### Acciones
 Hay 3 posibles acciones con respecto al Auto-Mod: [`mute`](#mute), [`kick`](#kick) y [`ban`](#ban)
