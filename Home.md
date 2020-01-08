@@ -4,7 +4,7 @@
 ---
 
 # ¿Qué es CodeX?
-CodeX, es la versión pública de **Jeffrey Bot** del servidor de [Jeffrey](https://www.youtube.com/JeffreyG). Es un bot multipropósitos: desde economía hasta moderación.
+CodeX, es la versión pública de **Jeffrey Bot** del servidor de [Jeffrey](https://www.youtube.com/JeffreyG). Es un bot de discord multipropósitos: desde economía hasta moderación.
 
 **99% personalizable.**
 
