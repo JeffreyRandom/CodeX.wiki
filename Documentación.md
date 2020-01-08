@@ -7,10 +7,11 @@
 # Mute Sync
 Este comando sincronizará el rol que esté configurado con [`/config muterole`](#mute-role) en todos los canales del servidor, útil cuando hay muchos canales en un servidor y se quiere evitar que un usuario muteado pueda hablar por error de permisos.
 
+> Uso: /mutesync
+
 # Config
 Este comando se usa para configurar los parámetros y la forma en que quieres que el bot se comporte en el servidor.
 
----
 > Uso: /config <[set](#sets)>
 
 ## Sets
