@@ -75,7 +75,7 @@ Este es el rol que se le dará a los usuarios que sean muteados.
 
 *Se sugiere hacer el role con ningún permiso y luego ejecutar el comando [`/mutesync`](#mute-sync).*
 
-> Uso: /config modrole <@role || ID del Rol>
+> Uso: /config muterole <@role || ID del Rol>
 
 ### Logging
 Es una configuración alternable como Auto-Mod. *0 o 1*, *sí o no*.
