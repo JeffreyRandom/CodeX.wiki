@@ -1,8 +1,14 @@
+# Lista de TODOS los comandos.
+* [Ayuda](#ayuda)
 * [MuteSync](#mute-sync)
 * [Config](#config)
   * [Sets](#sets)
 
 > El uso de cada comando estará al final de la explicación del mismo y se usarán los `<>` para referirse a lo obligatorio, `()` a lo opcional y `||` para referirse a "o". Estos símbolos no se deberán usar a la hora de ejecutar el comando.
+# Ayuda
+Este es el comando en el cual se explicarán los comandos sin la necesidad de abrir la Wiki.
+
+> Uso: /ayuda (ch || channel || canal)
 
 # Mute Sync
 Este comando sincronizará el rol que esté configurado con [`/config muterole`](#mute-role) en todos los canales del servidor, útil cuando hay muchos canales en un servidor y se quiere evitar que un usuario muteado pueda hablar por error de permisos.
