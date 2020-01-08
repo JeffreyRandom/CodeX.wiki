@@ -73,7 +73,7 @@ Este es el rol de Moderación que está en tu servidor. Este rol lo deberán ten
 ### Mute Role
 Este es el rol que se le dará a los usuarios que sean muteados.
 
-*Se sugiere hacer el role con ningún permiso y luego ejecutar el comando [`/mutesync`](#mute-sync)
+*Se sugiere hacer el role con ningún permiso y luego ejecutar el comando [`/mutesync`](#mute-sync).*
 
 > Uso: /config modrole <@role || ID del Rol>
 
