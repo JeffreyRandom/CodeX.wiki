@@ -15,13 +15,19 @@ Este comando se usa para configurar los parámetros y la forma en que quieres qu
 > Uso: /config <[set](#sets)>
 
 ## Sets
-Existen 5 posibles sets [`automod`](#auto-mod), [`adminrole`](#admin-role), [`modrole`](#mod-role), [`muterole`](#mute-role) y [`logging`](#logging).
+Existen 6 posibles sets [`prefix`](#prefix) [`automod`](#auto-mod), [`adminrole`](#admin-role), [`modrole`](#mod-role), [`muterole`](#mute-role) y [`logging`](#logging).
 
 Pero...
 
 * ¿Qué son los `sets`?
 
 Los `sets` son las posibles configuraciones que el bot tiene. A continuación explico qué es cada una.
+### Prefix
+Este será el prefijo con el que se ejecutarán los comandos.
+
+*El prefijo predeterminado es `/`*
+
+> Uso: /config prefix <Nuevo prefijo>
 
 ### Auto-Mod
 Es una configuración alternable, *0 o 1*, *sí o no*.
