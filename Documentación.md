@@ -3,9 +3,13 @@
 * [MuteSync](#mute-sync)
 * [Config](#config)
   * [Sets](#sets)
-    * [Mute](#mute)
-    * [Kick](#kick)
-    * [Ban](#ban)
+    * [Auto Mod](#auto-mod)
+      * [Mute](#mute)
+      * [Kick](#kick)
+      * [Ban](#ban)
+    * [Admin Role](#adminrole)
+    * [Mod Role](#modrole)
+    * [Mute Role](#muterole)
 
 > El uso de cada comando estará al final de la explicación del mismo y se usarán los `<>` para referirse a lo obligatorio, `()` a lo opcional y `||` para referirse a "o". Estos símbolos no se deberán usar a la hora de ejecutar el comando.
 # Ayuda
@@ -32,14 +36,14 @@ Pero...
 
 Los `sets` son las posibles configuraciones que el bot tiene. A continuación explico qué es cada una.
 
-### Prefix
+## Prefix
 Este será el prefijo con el que se ejecutarán los comandos.
 
 *El prefijo predeterminado es `/`*
 
 > Uso: /config prefix <**Nuevo prefijo**>
 
-### Auto-Mod
+## Auto-Mod
 Es una configuración alternable, *0 o 1*, *sí o no*.
 
 Dependiendo de la configuración establecida. El bot tomará medidas cuando un usuario llegue a una cantidad X de warns.
@@ -77,24 +81,24 @@ Se banea al usuario del servidor, y al igual que el [muteo](#mute), puede ser te
 ---
 > Uso: /config automod <#> ban (tiempo del ban)
 
-### Admin Role
+## Admin Role
 Este es el rol de Administrador que está en tu servidor. Se usará para determinar que usuarios pueden usar ciertos comandos.
 
 > Uso: /config adminrole <@role || ID del Rol>
 
-### Mod Role
+## Mod Role
 Este es el rol de Moderación que está en tu servidor. Este rol lo deberán tener los moderadores de tu servidor para que puedan usar ciertos comandos.
 
 > Uso: /config modrole <@role || ID del Rol>
 
-### Mute Role
+## Mute Role
 Este es el rol que se le dará a los usuarios que sean muteados.
 
 *Se sugiere hacer el role con ningún permiso y luego ejecutar el comando [`/mutesync`](#mute-sync).*
 
 > Uso: /config muterole <@role || ID del Rol>
 
-### Logging
+## Logging
 Es una configuración alternable como Auto-Mod. *0 o 1*, *sí o no*.
 
 Dependiendo de la configuración, el bot enviará logs a un canal determinado 
