@@ -43,7 +43,7 @@ Dependiendo de la configuración establecida. El bot tomará medidas cuando un u
 Hay 3 posibles acciones con respecto al Auto-Mod: [`mute`](#mute), [`kick`](#kick) y [`ban`](#ban)
 
 ### Mute
-Se le da un rol especial sin ningún permiso a un usuario con el fin de que no pueda hablar en ningún canal. Es posible hacer que el mute sea temporal poniendo el tiempo deseado del mute.
+Se le da un [rol especial](#mute-role) sin ningún permiso a un usuario con el fin de que no pueda hablar en ningún canal. Es posible hacer que el mute sea temporal poniendo el tiempo deseado del mute.
 
 **Ejemplo: 1h, 5d, 2m, 2s, etc.**
 > 1 hora, 5 días, 2 minutos, 2 segundos.
@@ -60,7 +60,7 @@ Se expulsa al usuario del servidor. Este puede volver a entrar a menos que sea [
 > Uso: /config automod <#> kick
 
 ### Ban
-Se banea al usuario, al igual que el [muteo](#mute), puede ser temporal.
+Se banea al usuario del servidor, y al igual que el [muteo](#mute), puede ser temporal.
 
 **Ejemplo: 1h, 5d, 2m, 2s, etc.**
 > 1 hora, 5 días, 2 minutos, 2 segundos.
