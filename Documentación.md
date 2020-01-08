@@ -1,5 +1,8 @@
 # Lista de TODOS los comandos.
 * [Ayuda](#ayuda)
+* [Auto Role](#auto-role)
+  * [Agregar](#agregar-add)
+  * [Eliminar](#eliminar-remove)
 * [MuteSync](#mute-sync)
 * [Config](#config)
   * [Sets](#sets)
@@ -18,6 +21,19 @@
 Este es el comando en el cual se explicarán los comandos sin la necesidad de abrir la Wiki.
 
 > Uso: /ayuda (ch || channel || canal)
+
+# Auto Role
+Esta función / comando del bot servirá para que los usuarios, por medio de reacciones se den roles. 
+
+> Uso: /autorole <**[add](#agregar-add)** || **[remove](#eliminar-remove)**> (ID de AutoRole en caso de eliminar) <@role || ID> <:emoji:> <#canal donde está el mensaje a reaccionar || ID> <**[ID del Mensaje](https://support.discordapp.com/hc/es/articles/206346498--D%C3%B3nde-puedo-encontrar-mi-ID-de-usuario-servidor-mensaje)**>
+
+## Agregar (add)
+Se agrega un nuevo Rol x Reacción.
+> Ejemplo de uso: /autorole add @Vip :sparkler: #vip-zone 591368251225662670
+
+## Eliminar (remove)
+Se elimina un Rol x Reacción.
+> Ejemplo de uso: /autorole remove 4125
 
 # Mute Sync
 Este comando sincronizará el rol que esté configurado con [`/config muterole`](#mute-role) en todos los canales del servidor, útil cuando hay muchos canales en un servidor y se quiere evitar que un usuario muteado pueda hablar por error de permisos.
