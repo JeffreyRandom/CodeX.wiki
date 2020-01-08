@@ -1,7 +1,11 @@
+* [MuteSync](#mute-sync)
 * [Config](#config)
   * [Sets](#sets)
 
 > El uso de cada comando estará al final de la explicación del mismo y se usarán los `<>` para referirse a lo obligatorio, `()` a lo opcional y `||` para referirse a "o". Estos símbolos no se deberán usar a la hora de ejecutar el comando.
+
+# Mute Sync
+Este comando sincronizará el rol que esté configurado con [`/config muterole`](#mute-role) en todos los canales del servidor, útil cuando hay muchos canales en un servidor y se quiere evitar que un usuario muteado pueda hablar por error de permisos.
 
 # Config
 Este comando se usa para configurar los parámetros y la forma en que quieres que el bot se comporte en el servidor.
@@ -10,7 +14,7 @@ Este comando se usa para configurar los parámetros y la forma en que quieres qu
 > Uso: /config <[set](#sets)>
 
 ## Sets
-Existen 4 posibles sets [`automod`](#auto-mod), [`adminrole`](#admin-role), [`modrole`](#mod-role) y [`logging`](#logging).
+Existen 5 posibles sets [`automod`](#auto-mod), [`adminrole`](#admin-role), [`modrole`](#mod-role), [`muterole`](#mute-role) y [`logging`](#logging).
 
 Pero...
 
@@ -63,6 +67,13 @@ Este es el rol de Administrador que está en tu servidor. Se usará para determi
 
 ### Mod Role
 Este es el rol de Moderación que está en tu servidor. Este rol lo deberán tener los moderadores de tu servidor para que puedan usar ciertos comandos.
+
+> Uso: /config modrole <@role || ID del Rol>
+
+### Mute Role
+Este es el rol que se le dará a los usuarios que sean muteados.
+
+*Se sugiere hacer el role con ningún permiso y luego ejecutar el comando [`/mutesync`](#mute-sync)
 
 > Uso: /config modrole <@role || ID del Rol>
 
