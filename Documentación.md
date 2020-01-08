@@ -15,6 +15,7 @@
     * [Mute Role](#mute-role)
     * [Logging](#logging)
       * [Canal de logs](#canal-de-logs)
+* [Install](#install)
 
 > El uso de cada comando estará al final de la explicación del mismo y se usarán los `<>` para referirse a lo obligatorio, `()` a lo opcional y `||` para referirse a "o". Estos símbolos no se deberán usar a la hora de ejecutar el comando.
 # Ayuda
@@ -133,3 +134,9 @@ El canal de los logs puede ser cambiado usando:
 Los tipos de logs **se podrán** seleccionar usando:
 
 > /config logs type <[tipo](coming-soon)>
+
+# Install
+Este comando se usa para crear el documento de configuraciones en la base de datos en caso de que este falte por algún fallo.
+
+**Se necesita el PERMISO de Administrador para poder usar este comando.**
+> Uso: /install
